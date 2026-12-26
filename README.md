@@ -2,7 +2,7 @@
 
 # Web Development Challenges (`Retos-de-desarrollo-web`)
 
-**A collection of self-imposed frontend challenges to sharpen HTML, CSS, and JavaScript craft.**
+**Random frontend projects I forced myself to build so I'd actually get better at HTML, CSS, and JS.**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://retos-de-desarrollo-web.vercel.app/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
@@ -15,41 +15,38 @@
 
 ---
 
-## Overview
+## What's in here?
 
-`Retos-de-desarrollo-web` gathers hands-on frontend exercises and mini-apps built from scratch without heavy frameworks. It also includes an open **Idea Bank** and **Community Directory** so anyone can propose a challenge or share their own solution via Pull Request.
+Reading tutorials forever doesn't work, so I started throwing self-imposed mini-apps into one repo without reaching for a framework. There's also an open idea bank and a community folder if you want to drop in your own challenge or solution.
 
-**Live site:** [retos-de-desarrollo-web.vercel.app](https://retos-de-desarrollo-web.vercel.app/)
+**Try it live:** [retos-de-desarrollo-web.vercel.app](https://retos-de-desarrollo-web.vercel.app/)
 
-## Included Projects & Structure
+## Folders
 
-| Directory / File | Description |
+| Path | What it is |
 | --- | --- |
-| `index.html` | Main landing page linking all challenges and references. |
-| `idea1 Diccionario/` | Interactive web dictionary challenge. |
-| `idea2 Compositor/` | Web-based music/pattern composer challenge. |
-| `directorio comunitario/` | Open folder for community-submitted challenge projects. |
-| `referencias.html` | Curated learning references and resources. |
-| `ideas.md` | Idea bank and contribution instructions (in Spanish). |
+| `index.html` | Hub page linking the challenges and study references |
+| `idea1 Diccionario/` | A web dictionary built from scratch |
+| `idea2 Compositor/` | A browser music/pattern composer |
+| `directorio comunitario/` | Community folder for PR-submitted projects |
+| `referencias.html` | Useful learning links |
+| `ideas.md` | Idea bank and contribution steps (in Spanish) |
 
-## Quick Start
-
-No build step or dependencies required:
+## Run it locally
 
 ```bash
 git clone https://github.com/Lott-Campuzano/Retos-de-desarrollo-web.git
 cd Retos-de-desarrollo-web
-# Open index.html directly in your browser or run a local static server:
 python3 -m http.server 8080
 ```
 
-## Contributing
+Or just double-click `index.html`.
 
-Contributions and new challenge ideas are welcome!
+## Want to add something?
 
-1. **Add an idea:** Fork the repo, add your project idea and GitHub profile link to [`ideas.md`](ideas.md), and open a Pull Request.
-2. **Submit your project:** Create a new subfolder inside `directorio comunitario/` containing your project and a `README.md`, then open a Pull Request.
+1. **Drop an idea:** Fork the repo, add your idea + your GitHub link to [`ideas.md`](ideas.md), and open a PR.
+2. **Submit a mini-project:** Add a subfolder inside `directorio comunitario/` with your code and a short `README.md`, then open a PR.
 
 ## License
 
-Released under the [CC0 1.0 Universal](LICENSE) license.
+[CC0 1.0 Universal](LICENSE). Do whatever you want with it.
