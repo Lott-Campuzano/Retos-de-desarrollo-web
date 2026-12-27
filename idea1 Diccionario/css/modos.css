@@ -63,5 +63,23 @@
 
     .boton:hover .texto-boton.adaptive{background: var(--blurOscuroActivo);}
 
+    footer{
+        border-top-color: rgba(239, 236, 227, 0.14);
+    }
 
+    footer .subtitulo,
+    footer .subtitulo.adaptive{
+        display: block;
+        text-align: center;
+        font-size: 0.76rem;
+        letter-spacing: 0.08em;
+        color: rgba(239, 236, 227, 0.56);
+    }
+
+    footer .subtitulo a:hover,
+    footer .subtitulo a:focus-visible,
+    footer .subtitulo.adaptive a:hover,
+    footer .subtitulo.adaptive a:focus-visible{
+        color: var(--fondoClaro);
+    }
 }

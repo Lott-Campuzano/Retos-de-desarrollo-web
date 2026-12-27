@@ -1,18 +1,128 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es-mx">
 <head>
-    <meta charset="UTF-8">
-    <title>Herramientas para compositores</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herramientas de compositor | Retos de desarrollo web</title>
   <link rel="stylesheet" href="css/estilos.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
 </head>
 <body class="fondo adaptive">
-<header>
-  <h1 class="titulo1 adaptive">Herramientas de compositor</h1>
-</header>
+<div class="compositor-wrap">
+  <nav class="volver-nav" aria-label="Navegación">
+    <a class="volver-enlace adaptive" href="../index.html">&larr; Volver al índice</a>
+  </nav>
 
+  <header class="compositor-header">
+    <h1 class="titulo1 adaptive"><span class="acento">&lt;/</span>Herramientas de compositor<span class="acento">&gt;</span></h1>
+    <p class="intro adaptive">Calcula tiempos de delay en milisegundos con Tap Tempo y consulta escalas y tríadas diatónicas al instante.</p>
+  </header>
 
+  <main class="compositor-grid">
+    <!-- Herramienta 1: Tap Tempo / BPM + Delay ms -->
+    <section class="panel adaptive" aria-labelledby="titulo-tempo">
+      <div class="panel-top">
+        <div>
+          <span class="panel-tag">01 / RITMO Y TIEMPO</span>
+          <h2 id="titulo-tempo" class="panel-titulo adaptive">Tap Tempo y calculadora de delay</h2>
+        </div>
+        <div class="bpm-readout" aria-live="polite">
+          <span id="bpm-valor" class="bpm-numero">120</span>
+          <span class="bpm-unidad">BPM</span>
+        </div>
+      </div>
+
+      <div class="tempo-controles">
+        <div class="tap-fila">
+          <button type="button" id="btn-tap" class="btn-primario">Tap Tempo</button>
+          <button type="button" id="btn-tap-reset" class="btn-secundario adaptive">Reiniciar taps</button>
+          <span id="tap-estado" class="tap-meta adaptive" role="status" aria-live="polite">Pulsa repetidamente o usa la tecla T</span>
+        </div>
+
+        <div class="bpm-inputs">
+          <label class="campo-inline" for="input-bpm">
+            <span>BPM manual</span>
+            <input id="input-bpm" type="number" min="30" max="300" step="1" value="120" inputmode="numeric">
+          </label>
+          <input id="slider-bpm" type="range" min="40" max="240" step="1" value="120" aria-label="Ajustar BPM">
+        </div>
+
+        <div class="presets-fila" role="group" aria-label="Tempos frecuentes">
+          <button type="button" class="chip-btn adaptive" data-bpm-preset="80">80 BPM</button>
+          <button type="button" class="chip-btn adaptive" data-bpm-preset="100">100 BPM</button>
+          <button type="button" class="chip-btn adaptive" data-bpm-preset="120">120 BPM</button>
+          <button type="button" class="chip-btn adaptive" data-bpm-preset="140">140 BPM</button>
+          <button type="button" class="chip-btn adaptive" data-bpm-preset="160">160 BPM</button>
+        </div>
+
+        <div class="tempo-metricas adaptive">
+          <span>Pulso (1/4): <strong id="metrica-hz">2.00 Hz</strong></span>
+          <span>Compás 4/4: <strong id="metrica-compas">2000.0 ms</strong></span>
+        </div>
+      </div>
+
+      <div class="tabla-wrap">
+        <table class="tabla-delay adaptive">
+          <thead>
+            <tr>
+              <th scope="col">Figura</th>
+              <th scope="col">Normal</th>
+              <th scope="col">Puntillo (1.5×)</th>
+              <th scope="col">Tresillo (2/3×)</th>
+            </tr>
+          </thead>
+          <tbody id="delay-tbody"></tbody>
+        </table>
+      </div>
+      <p id="delay-copiado" class="copia-aviso adaptive" role="status" aria-live="polite">Haz clic en cualquier valor en ms para copiarlo.</p>
+    </section>
+
+    <!-- Herramienta 2: Referencia de escalas y acordes -->
+    <section class="panel adaptive" aria-labelledby="titulo-escalas">
+      <div class="panel-top">
+        <div>
+          <span class="panel-tag">02 / ARMONÍA</span>
+          <h2 id="titulo-escalas" class="panel-titulo adaptive">Escalas y tríadas diatónicas</h2>
+        </div>
+        <div id="escala-resumen" class="escala-badge adaptive">C Mayor</div>
+      </div>
+
+      <div class="selector-bloque">
+        <span class="selector-etiqueta adaptive">Tónica</span>
+        <div id="root-selector" class="notas-grid" role="group" aria-label="Seleccionar nota tónica"></div>
+      </div>
+
+      <div class="selector-bloque">
+        <span class="selector-etiqueta adaptive">Modo o escala</span>
+        <div id="mode-selector" class="modos-fila" role="group" aria-label="Seleccionar modo"></div>
+      </div>
+
+      <div class="escala-info adaptive">
+        <div class="formula-fila">
+          <span class="selector-etiqueta adaptive">Notas de la escala</span>
+          <span id="escala-formula" class="formula-texto adaptive">T · T · S · T · T · T · S</span>
+        </div>
+        <div id="escala-notas" class="notas-salida" aria-live="polite"></div>
+        <div id="teclado-octava" class="teclado-octava" aria-hidden="true"></div>
+      </div>
+
+      <div class="acordes-bloque">
+        <div class="formula-fila">
+          <span class="selector-etiqueta adaptive">Tríadas diatónicas</span>
+          <span id="acordes-nota" class="formula-texto adaptive">Grados I – vii°</span>
+        </div>
+        <div id="acordes-grid" class="acordes-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="maker-footer adaptive">
+    <p class="subtitulo adaptive">Hecho con &lt;3 por <a href="https://lott-campuzano.vercel.app/" target="_blank" rel="noopener noreferrer">Lott Campuzano</a></p>
+  </footer>
+</div>
+
+<script src="js/compositor.js"></script>
 </body>
 </html>
