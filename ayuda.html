@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es-mx">
+<head>
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayuda y solución de problemas · Retos de desarrollo web</title>
+    <meta name="description" content="Centro de ayuda y solución de problemas de Retos de desarrollo web (RDW): inicio rápido, retos interactivos y contacto oficial.">
+    <link rel="stylesheet" href="src/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+</head>
+<body class="fondo adaptive">
+<header class="pagina-contenido">
+    <div class="brand-header">
+        <a href="index.html" class="rdw-help-home" aria-label="Volver al inicio">
+            <img src="icon.svg" alt="RDW" width="48" height="48" class="brand-shield">
+        </a>
+        <h1 class="titulo1 adaptive"><span class="degradado">&lt;/</span>Ayuda<span class="degradado">&gt;</span></h1>
+    </div>
+    <p class="texto adaptive">Guía rápida de autoservicio para usar los retos en escritorio y móvil, resolver fallos y contactar solo por los canales oficiales.</p>
+    <div class="rdw-help-pills">
+        <a href="index.html">← Inicio</a>
+        <a href="#primeros-pasos">Primeros pasos</a>
+        <a href="#problemas">Problemas</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://github.com/Lott-Campuzano/Retos-de-desarrollo-web/blob/main/docs/DOCUMENTACION.md" target="_blank" rel="noopener noreferrer">Manual ↗</a>
+    </div>
+</header>
+
+<main class="pagina-contenido rdw-help-main">
+    <section id="primeros-pasos" class="rdw-help-section">
+        <h2 class="titulo2 adaptive"><span class="degradado">[</span>primeros pasos<span class="degradado">]</span></h2>
+        <pre class="rdw-help-code"><code>git clone https://github.com/Lott-Campuzano/Retos-de-desarrollo-web.git
+cd Retos-de-desarrollo-web
+python3 -m http.server 4173</code></pre>
+    </section>
+
+    <section id="problemas" class="rdw-help-section">
+        <h2 class="titulo2 adaptive"><span class="degradado">[</span>problemas y soluciones<span class="degradado">]</span></h2>
+        <div class="rdw-help-toolbar">
+            <label class="rdw-sr-only" for="help-filter">Filtrar problemas de RDW</label>
+            <input id="help-filter" class="rdw-help-search" type="search" placeholder="Filtrar: splash, audio, 404, móvil, fuentes…" autocomplete="off">
+            <button id="help-clear" class="rdw-help-btn" type="button">Limpiar</button>
+            <p id="help-count" class="rdw-help-count" aria-live="polite">5 soluciones disponibles</p>
+        </div>
+        <div class="rdw-help-list">
+            <details class="rdw-help-item" data-help-item open>
+                <summary>La pantalla splash no se cierra</summary>
+                <div class="rdw-help-item-body"><p>Pulsa el botón <strong>Entrar</strong>. Si no responde, haz recarga forzada (<code>Ctrl+Shift+R</code>) y verifica que JavaScript esté habilitado.</p></div>
+            </details>
+            <details class="rdw-help-item" data-help-item>
+                <summary>El audio de portada no reproduce</summary>
+                <div class="rdw-help-item-body"><p>Pulsa manualmente Play en el reproductor y comprueba que la pestaña o tu teléfono no estén silenciados.</p></div>
+            </details>
+            <details class="rdw-help-item" data-help-item>
+                <summary>Error 404 al abrir Diccionario o Compositor</summary>
+                <div class="rdw-help-item-body"><p>Accede desde los enlaces de <code>index.html</code> (las carpetas contienen espacios codificados como <code>%20</code>).</p></div>
+            </details>
+            <details class="rdw-help-item" data-help-item>
+                <summary>Elementos desalineados en pantalla móvil</summary>
+                <div class="rdw-help-item-body"><p>Haz recarga forzada para obtener la versión actual de <code>src/estilos.css</code> optimizada para <code>375px+</code> sin scroll horizontal.</p></div>
+            </details>
+            <details class="rdw-help-item" data-help-item>
+                <summary>Las fuentes no cargan sin conexión</summary>
+                <div class="rdw-help-item-body"><p>Los retos siguen funcionando con fuentes de respaldo del sistema aunque no haya acceso a Google Fonts.</p></div>
+            </details>
+        </div>
+        <p id="help-empty" class="rdw-help-empty" hidden>No hay coincidencias con ese filtro. Prueba otra palabra clave o abre un Issue en GitHub.</p>
+    </section>
+
+    <section id="contacto" class="rdw-help-section">
+        <h2 class="titulo2 adaptive"><span class="degradado">[</span>contacto oficial<span class="degradado">]</span></h2>
+        <p class="texto adaptive">Los únicos medios de contacto oficiales de RDW son GitHub Issues y correo electrónico.</p>
+        <div class="rdw-help-contact-grid">
+            <article class="rdw-help-card">
+                <h3>Abrir un Issue en GitHub</h3>
+                <p>Reporta errores en móvil o escritorio indicando qué reto falló y tu navegador.</p>
+                <a class="rdw-help-cta" href="https://github.com/Lott-Campuzano/Retos-de-desarrollo-web/issues/new" target="_blank" rel="noopener noreferrer">Abrir Issue ↗</a>
+            </article>
+            <article class="rdw-help-card">
+                <h3>Escribir por correo</h3>
+                <p>Contacto directo para consultas privadas sobre RDW.</p>
+                <a class="rdw-help-cta rdw-help-cta--ghost" href="mailto:lott-campuzano@proton.me?subject=%5BRDW%5D%20Ayuda">lott-campuzano@proton.me</a>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="maker-footer adaptive">
+    <p class="subtitulo adaptive">
+        <a href="index.html">Inicio</a> ·
+        <a href="ayuda.html" aria-current="page">Ayuda</a> ·
+        <a href="https://github.com/Lott-Campuzano/Retos-de-desarrollo-web/issues/new" target="_blank" rel="noopener noreferrer">Abrir Issue</a> ·
+        <a href="mailto:lott-campuzano@proton.me">lott-campuzano@proton.me</a>
+    </p>
+    <p class="subtitulo adaptive">Hecho con &lt;3 por <a href="https://lott-campuzano.vercel.app/" target="_blank" rel="noopener noreferrer">Lott Campuzano</a></p>
+</footer>
+
+<script src="src/help.js" defer></script>
+</body>
+</html>
