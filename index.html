@@ -2,6 +2,7 @@
 <html lang="es-mx">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Retos de desarrollo web</title>
     <link rel="stylesheet" href="src/estilos.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -10,66 +11,39 @@
 </head>
 <body class="fondo adaptive">
 <div class="grano"></div>
-<header>
-    <h1 class="titulo1 adaptive"><span class="degradado">&#60&#47</span>Retos de desarrollo web<span class="degradado">&#62</span></h1>
-    <center>
-        <audio autoplay><source src="src/youth®%20-%20a%20little%20break%20%5BNCS%20Release%5D.mp3" type="audio/mpeg"></audio>
-    </center>
+<header class="pagina-contenido">
+    <h1 class="titulo1 adaptive"><span class="degradado">&lt;/</span>Retos de desarrollo web<span class="degradado">&gt;</span></h1>
+    <div class="audio-wrapper">
+        <audio controls preload="none">
+            <source src="src/youth®%20-%20a%20little%20break%20%5BNCS%20Release%5D.mp3" type="audio/mpeg">
+            Tu navegador no soporta el elemento de audio.
+        </audio>
+    </div>
 
-    <p class="texto adaptive">Este proyecto fue pensado para mejorar en tecnologias de desarrollo web,
-    como lo son HTML, CSS, Javascript, Typescript, TailwindCSS y Angular.
-        En ese respectivo orden.</p>
+    <p class="texto adaptive">Este proyecto fue pensado para mejorar en tecnologías de desarrollo web,
+    como HTML, CSS, JavaScript, TypeScript, TailwindCSS y Angular, en ese orden.</p>
 </header>
-<main>
+<main class="pagina-contenido">
     <h2 class="titulo2 adaptive"><span class="degradado">[</span>proyectos creados<span class="degradado">]</span></h2>
     <ol class="lista adaptive">
         <li value="1"><a href="idea1%20Diccionario/index.html" class="enlace adaptive">Diccionario mexicano</a></li>
         <li><a href="idea2%20Compositor/index.html" class="enlace adaptive">Herramientas de compositor</a></li>
-        <li><a href="#" class="enlace adaptive">Paletas de color</a></li>
-        <li><a href="#" class="enlace adaptive">Mascota virtual</a></li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
-        <li>Proximamente</li>
+        <li><a href="referencias.html" class="enlace adaptive">Referencias y documentación</a></li>
     </ol>
+    <p class="nota-desarrollo adaptive">Próximamente se sumarán nuevos ejercicios prácticos en desarrollo.</p>
+
     <div class="splash adaptive">
         <div class="contenedor">
-            <h1 class="titulo-splash adaptive">&#60&#47Retos de desarrollo web&#62</h1>
-            <p class="texto1 adaptive">Actualmente este sitio esta optimizado para computadoras, no para dispositivos moviles</p>
-            <button class="boton adaptive">Entrar</button>
+            <h1 class="titulo-splash adaptive">&lt;/Retos de desarrollo web&gt;</h1>
+            <p class="texto1 adaptive">Actualmente este sitio está pensado primero para escritorio, aunque funciona también en dispositivos móviles.</p>
+            <button type="button" class="boton adaptive">Entrar</button>
         </div>
     </div>
 </main>
-<footer style="padding-top: 30px">
-    <p class="subtitulo adaptive">Hecho con <3 por Lott-Campuzano</p>
+<footer class="maker-footer adaptive">
+    <p class="subtitulo adaptive">Hecho con &lt;3 por <a href="https://lott-campuzano.vercel.app/" target="_blank" rel="noopener noreferrer">Lott Campuzano</a></p>
 </footer>
 
-<script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-</script>
-<script defer src="/<unique-path>/script.js"></script>
 <script src="src/app.js"></script>
 </body>
 </html>

@@ -95,3 +95,34 @@
     color: var(--fondoOscuro);
 }
 
+footer{
+    align-self: center;
+    width: min(640px, calc(100% - 80px));
+    margin: 3rem auto 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(33, 33, 33, 0.14);
+    text-align: center;
+}
+
+footer .subtitulo{
+    display: block;
+    margin: 0;
+    text-align: center;
+    font-family: var(--fuentePrincipal);
+    font-size: 0.76rem;
+    letter-spacing: 0.08em;
+    color: rgba(33, 33, 33, 0.6);
+}
+
+footer .subtitulo a{
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+footer .subtitulo a:hover,
+footer .subtitulo a:focus-visible{
+    color: var(--fondoOscuro);
+}
+
+
