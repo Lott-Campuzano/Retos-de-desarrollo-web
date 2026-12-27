@@ -706,3 +706,11 @@ a:focus-visible{
         color: var(--fondoClaro);
     }
 }
+/* Móvil: la tabla se desplaza dentro de su caja en lugar de ensanchar la página */
+@media (max-width: 600px){
+    .tabla-delay{
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}
