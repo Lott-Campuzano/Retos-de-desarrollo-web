@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.svg" width="96" height="96" alt="RDW icon"></p>
+
 # Retos de desarrollo web
 
 [English](#english) · [Español](#español) · [Live Site](https://retos-de-desarrollo-web.vercel.app/)

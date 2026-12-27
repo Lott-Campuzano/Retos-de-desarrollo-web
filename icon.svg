@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" role="img" aria-label="Retos de desarrollo web">
+  <!-- HTML5 / CSS3-style faceted shield crest -->
+  <path d="M24 22H232L212 214L128 238L44 214L24 22Z" fill="#E34F26"/>
+  <path d="M128 38H214L198 201L128 221V38Z" fill="#F06529"/>
+  <path d="M36 33H220L202 204L128 225L54 204L36 33Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="3"/>
+  <!-- Top crisp bracket mark -->
+  <text x="128" y="88" text-anchor="middle" fill="#FFE6DC" font-family="ui-monospace, Menlo, Consolas, monospace" font-weight="800" font-size="22" letter-spacing="3">&lt;/&gt;</text>
+  <!-- Pure vector RDW monogram centered well inside shield (no font overflow anywhere) -->
+  <g fill="#FFFFFF" transform="translate(128 132) scale(0.84) translate(-128 -132)">
+    <!-- R -->
+    <path d="M58 106H86C95 106 100 111 100 120C100 127 96 132 89 133L101 158H88L77 135H70V158H58V106ZM70 116V126H83C87 126 89 124 89 121C89 118 87 116 83 116H70Z"/>
+    <!-- D -->
+    <path d="M108 106H130C144 106 151 115 151 132C151 149 144 158 130 158H108V106ZM120 116V148H129C136 148 139 143 139 132C139 121 136 116 129 116H120Z"/>
+    <!-- W -->
+    <path d="M156 106H168L173 141L180 114H189L196 141L201 106H213L202 158H191L184.5 131L178 158H167L156 106Z"/>
+  </g>
+  <!-- Faceted base bar echoing classic HTML5/CSS3 shield -->
+  <rect x="68" y="174" width="60" height="10" rx="2" fill="#EBEBEB"/>
+  <rect x="128" y="174" width="60" height="10" rx="2" fill="#FFFFFF"/>
+</svg>
