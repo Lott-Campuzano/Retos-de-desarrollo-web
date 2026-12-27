@@ -126,3 +126,13 @@ footer .subtitulo a:focus-visible{
 }
 
 
+
+/* Móvil: evita desbordamiento horizontal en pantallas angostas */
+@media (max-width: 600px){
+    .contenedor{
+        min-width: 0;
+        margin: 24px 12px;
+        padding: 20px;
+    }
+    .titulo1{ font-size: 30px; }
+}
