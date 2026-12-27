@@ -456,3 +456,61 @@ html{
         color: var(--fondoClaro);
     }
 }
+
+/* ---------- Página de ayuda (ayuda.html) ---------- */
+.rdw-help-home { display: inline-flex; align-items: center; text-decoration: none; }
+.rdw-help-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.rdw-help-pills a {
+    padding: 0.42rem 0.85rem; border-radius: 999px; text-decoration: none; font-size: 0.85rem;
+    border: 1px solid var(--bordeClaro); color: inherit; background: var(--superficieClaro);
+}
+.rdw-help-main { display: grid; gap: 2rem; margin-top: 2rem; margin-bottom: 2.5rem; }
+.rdw-help-section { display: grid; gap: 0.9rem; }
+.rdw-help-code {
+    margin: 0; padding: 1rem 1.15rem; border-radius: 10px; overflow-x: auto;
+    background: #1a1a1c; color: #efece3; font-family: var(--fuenteSecundaria); font-size: 0.84rem;
+}
+.rdw-help-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.rdw-help-search {
+    flex: 1 1 220px; min-width: 0; padding: 0.65rem 0.9rem; border-radius: 10px;
+    border: 1px solid var(--bordeClaro); background: var(--superficieClaro); color: inherit; font: inherit;
+}
+.rdw-help-btn {
+    padding: 0.6rem 0.95rem; border-radius: 10px; border: 1px solid var(--bordeClaro);
+    background: var(--superficieClaro); color: inherit; cursor: pointer; font: inherit;
+}
+.rdw-help-count { margin: 0; font-size: 0.84rem; opacity: 0.78; }
+.rdw-help-list { display: grid; gap: 0.65rem; }
+.rdw-help-item {
+    border: 1px solid var(--bordeClaro); border-radius: 12px;
+    background: var(--superficieClaro); overflow: hidden;
+}
+.rdw-help-item[open] { border-color: var(--color2); }
+.rdw-help-item summary {
+    cursor: pointer; padding: 0.92rem 1.05rem; font-weight: 700; list-style: none;
+    display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; font-family: var(--fuentePrincipal);
+}
+.rdw-help-item summary::-webkit-details-marker { display: none; }
+.rdw-help-item summary::after { content: "+"; color: var(--color2); }
+.rdw-help-item[open] summary::after { content: "−"; }
+.rdw-help-item-body { padding: 0 1.05rem 0.95rem; border-top: 1px solid var(--bordeClaro); font-family: var(--fuentePrincipal); }
+.rdw-help-item-body p { margin: 0.65rem 0 0; }
+.rdw-help-empty { margin: 0; padding: 0.9rem 1rem; border: 1px dashed var(--bordeClaro); border-radius: 10px; }
+.rdw-help-contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.rdw-help-card {
+    border: 1px solid var(--bordeClaro); border-radius: 12px; background: var(--superficieClaro);
+    padding: 1.25rem; display: grid; gap: 0.7rem; align-content: start;
+}
+.rdw-help-card h3, .rdw-help-card p { margin: 0; font-family: var(--fuentePrincipal); }
+.rdw-help-cta {
+    display: inline-flex; width: fit-content; padding: 0.55rem 1rem; border-radius: 999px;
+    background: var(--color2); color: #fff; text-decoration: none; font-weight: 700; font-size: 0.85rem;
+}
+.rdw-help-cta--ghost { background: transparent; color: inherit; border: 1px solid var(--color2); }
+.rdw-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media (prefers-color-scheme: dark) {
+    .rdw-help-pills a, .rdw-help-search, .rdw-help-btn, .rdw-help-item, .rdw-help-card {
+        background: var(--superficieOscuro); border-color: var(--bordeOscuro);
+    }
+    .rdw-help-item-body { border-top-color: var(--bordeOscuro); }
+}

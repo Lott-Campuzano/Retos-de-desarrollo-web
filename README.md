@@ -68,6 +68,14 @@ python3 -m http.server 8000
 
 <a id="español"></a>
 
+### Documentation & Help
+
+- **Full manual (Getting Started → Troubleshooting):** [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md)
+- **Interactive Help page:** <https://retos-de-desarrollo-web.vercel.app/ayuda.html>
+- **Contact (only official channels):**
+  - Open a GitHub Issue: <https://github.com/Lott-Campuzano/Retos-de-desarrollo-web/issues/new>
+  - Email: <mailto:lott-campuzano@proton.me> (`lott-campuzano@proton.me`)
+
 ## Español
 
 Proyecto personal pensado para practicar y mejorar en tecnologías de desarrollo web: **HTML, CSS, JavaScript, TypeScript, Tailwind CSS y Angular**, en ese respectivo orden.
@@ -123,3 +131,11 @@ python3 -m http.server 8000
 - Hecho con `<3` por **Lott Campuzano (`geek_3R`)**.
 - Referencias de documentación e inspiración reunidas en [`referencias.html`](referencias.html).
 - Licencia **CC0 1.0 Universal** (ver [`LICENSE`](LICENSE)).
+
+### Documentación y Ayuda
+
+- **Manual completo (Getting Started → Problemas y soluciones):** [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md)
+- **Página de ayuda interactiva:** <https://retos-de-desarrollo-web.vercel.app/ayuda.html>
+- **Contacto (únicos medios oficiales):**
+  - Abrir un Issue en GitHub: <https://github.com/Lott-Campuzano/Retos-de-desarrollo-web/issues/new>
+  - Correo electrónico: <mailto:lott-campuzano@proton.me> (`lott-campuzano@proton.me`)
